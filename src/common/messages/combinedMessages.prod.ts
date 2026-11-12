@@ -5210,7 +5210,7 @@ export const allMessages: Readonly<Record<string, Readonly<Record<string, string
             "此路徑包含超過 ${maxBytes} 個 UTF-8 位元組的檔名或資料夾名稱，可能無法在部分 Android 和 Linux 檔案系統上使用。",
     },
     "moduleLog.showLog": {
-        def: "Show Log",
+        def: "Show sync log",
         es: "Mostrar registro",
         fr: "Afficher le journal",
         he: "הצג יומן",
